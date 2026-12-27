@@ -1,0 +1,13 @@
+# Only publish docs, scripts and agent descriptors.
+*
+!*/
+!/.gitignore
+!/README.md
+!/sports-topplays/SKILL.md
+!/jianying-otio/SKILL.md
+!/*/scripts/*.py
+!/*/agents/openai.yaml
+!/*/references/*.md
+.venv/
+.git/
+__pycache__/
