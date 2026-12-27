@@ -1,0 +1,4 @@
+interface:
+  display_name: "运动集锦 · 弧线与余震"
+  short_description: "沿用乒乓球与保龄球样片风格，制作十佳球、五佳球和叙事集锦"
+  default_prompt: "使用 $sports-topplays，先生成合成样张校准版式与节奏，再把我的运动素材剪成同系列的十佳球。先讲清技术原因，遇到贴切、可核实的热点再点一句。"
